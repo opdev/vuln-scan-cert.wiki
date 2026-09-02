@@ -1,3 +1,9 @@
+On a Central that has been provisioned on ACS CS using a Red Hat SSO Service Account, it is currently not possible to log into the Central UI (neither with the Service Account, nor with the associated Red Hat main account).
+
+This scripts log into the Central with the Service Account credentials, add the "Red Hat SSO" authentication provider, and add a user (mgoerens@redhat.com in this example) with the Admin role.
+
+Thus, it becomes possible to log into the Central UI with the Red Hat Account.
+
 ```
 #!/bin/env python
 # USAGE: export ROX_API_ENDPOINT="https://acs-d86nchine9es73aju6s0.acs.rhcloud.com" OCM_TOKEN=`ocm token`; ./add_user.py
